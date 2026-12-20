@@ -19,3 +19,12 @@
   status: active
   pinned: true
   lang: TypeScript
+
+- name: iWM
+  description: Tiling window manager for macOS with master-and-stack and deck layouts. You drive it from the keyboard, with SIP on and one permission to grant (Accessibility).
+  url: ''
+  repo: https://github.com/timjstacey/iWM
+  tags: [Swift, macOS, Accessibility API]
+  status: active
+  pinned: false
+  lang: Swift

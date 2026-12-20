@@ -5,6 +5,7 @@ describe('langColor', () => {
   it('returns the brand hex for a known language', () => {
     expect(langColor('TypeScript')).toBe('#3178c6');
     expect(langColor('Shell')).toBe('#89e051');
+    expect(langColor('Swift')).toBe('#f05138');
   });
 
   it('falls back to overlay2 for an unknown language', () => {
