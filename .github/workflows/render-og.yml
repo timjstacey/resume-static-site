@@ -40,7 +40,8 @@ concurrency:
 
 jobs:
   render:
-    runs-on: ubuntu-latest
+    # Pinned: Playwright 1.60 does not support Ubuntu 26.04 (ubuntu-latest). See #234.
+    runs-on: ubuntu-24.04
     # Skip fork PRs: repo secrets (CI_BOT_PRIVATE_KEY) aren't exposed to fork
     # PRs, so the token mint would fail — and a fork branch isn't pushable anyway.
     # The blog routine only ever opens same-repo claude/ branches.
