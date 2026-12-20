@@ -19,21 +19,3 @@
   status: active
   pinned: true
   lang: TypeScript
-
-- name: Funny Animal Videos
-  description: Pulls funny animal clips from Reddit, stitches landscape videos into 10-minute compilations, and uploads portrait clips as YouTube Shorts.
-  url: ''
-  repo: https://github.com/timjstacey/youtube-funny-videos
-  tags: [Python, YouTube API, ffmpeg, Reddit, Docker]
-  status: active
-  pinned: false
-  lang: Python
-
-- name: Agent Sandbox
-  description: Dockerized Claude Code sandbox. Runs Claude Code and dev tooling in an isolated container against bind-mounted host repos, with UID/GID matching so edited files stay owned by you.
-  url: ''
-  repo: https://github.com/timjstacey/agent-sandbox
-  tags: [Docker, Shell, Claude Code]
-  status: active
-  pinned: false
-  lang: Shell

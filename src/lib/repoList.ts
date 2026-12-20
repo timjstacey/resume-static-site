@@ -7,6 +7,4 @@
 export const REPO_URLS: string[] = [
   'https://github.com/timjstacey/resume-static-site',
   'https://github.com/timjstacey/linkedin-post-generator',
-  'https://github.com/timjstacey/youtube-funny-videos',
-  'https://github.com/timjstacey/agent-sandbox',
 ];
