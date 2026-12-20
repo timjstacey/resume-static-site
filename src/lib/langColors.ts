@@ -12,6 +12,7 @@ export const LANG_COLORS: Record<string, string> = {
   Go: '#00add8',
   Rust: '#dea584',
   Shell: '#89e051',
+  Swift: '#f05138',
 };
 
 export function langColor(lang: string | undefined): string {
